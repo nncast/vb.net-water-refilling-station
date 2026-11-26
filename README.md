@@ -4,7 +4,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/version-0.2.1-4169E1?style=flat-square" alt="version">
-  <img src="https://img.shields.io/badge/status-complete-4169E1?style=flat-square" alt="status">
+  <img src="https://img.shields.io/badge/status-complete-1A7F37?style=flat-square" alt="status">
   <img src="https://img.shields.io/badge/VB.NET-Windows_Forms-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="VB.NET">
   <img src="https://img.shields.io/badge/.NET_Framework-4.8.1-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET Framework">
   <img src="https://img.shields.io/badge/MariaDB-XAMPP-003545?style=flat-square&logo=mariadb&logoColor=white" alt="MariaDB">

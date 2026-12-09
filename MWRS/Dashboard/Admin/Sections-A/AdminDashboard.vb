@@ -103,7 +103,7 @@
         Try
             reportForm = A9_Report
         Catch ex As Exception
-            MsgBox("Reports need the SAP Crystal Reports runtime for .NET Framework (32-bit), which isn't installed on this computer." & vbCrLf & vbCrLf &
+            MsgBox("Reports need the SAP Crystal Reports runtime for .NET Framework (32-bit), version 13.0.4000 or later, which isn't installed on this computer." & vbCrLf & vbCrLf &
                    "Install it from SAP's download page, then open Report again." & vbCrLf & vbCrLf & "Details: " & If(ex.InnerException, ex).Message,
                    MsgBoxStyle.Exclamation, "Crystal Reports Runtime Missing")
             Exit Sub
